@@ -70,74 +70,44 @@
     background: rgba(123,94,255,0.1); border: 0.5px solid rgba(123,94,255,0.3);
     padding: 6px 14px; border-radius: 100px;
     font-size: 0.8rem; font-weight: 500; color: #a48fff;
-    margin-bottom: 2rem;
-    width: fit-content;
+    margin-bottom: 2rem; width: fit-content;
   }
   .hero-tag::before { content: ''; width: 6px; height: 6px; background: var(--accent); border-radius: 50%; animation: pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
   .hero-name {
     font-family: 'Syne', sans-serif;
     font-size: clamp(3rem, 7vw, 6rem);
-    font-weight: 800;
-    line-height: 1.0;
-    letter-spacing: -0.04em;
-    margin-bottom: 0.5rem;
+    font-weight: 800; line-height: 1.0;
+    letter-spacing: -0.04em; margin-bottom: 0.5rem;
   }
-  .hero-name em {
-    font-family: 'DM Serif Display', serif;
-    font-style: italic;
-    color: var(--accent);
-  }
+  .hero-name em { font-family: 'DM Serif Display', serif; font-style: italic; color: var(--accent); }
   .hero-role {
     font-family: 'Syne', sans-serif;
     font-size: clamp(1rem, 2.5vw, 1.5rem);
-    font-weight: 500;
-    color: var(--muted);
-    margin-bottom: 2rem;
-    letter-spacing: -0.01em;
+    font-weight: 500; color: var(--muted); margin-bottom: 2rem; letter-spacing: -0.01em;
   }
-  .hero-desc {
-    max-width: 540px;
-    color: var(--muted);
-    font-size: 1rem;
-    line-height: 1.8;
-    margin-bottom: 3rem;
-  }
+  .hero-desc { max-width: 580px; color: var(--muted); font-size: 1rem; line-height: 1.8; margin-bottom: 3rem; }
   .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
   .btn-primary {
-    background: var(--accent);
-    color: #fff;
-    border: none;
-    padding: 0.875rem 2rem;
-    border-radius: 100px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 500;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
+    background: var(--accent); color: #fff; border: none;
+    padding: 0.875rem 2rem; border-radius: 100px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 500;
+    cursor: pointer; text-decoration: none; display: inline-block;
     transition: transform 0.2s, box-shadow 0.2s;
   }
   .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(123,94,255,0.3); }
   .btn-secondary {
-    background: transparent;
-    color: var(--text);
+    background: transparent; color: var(--text);
     border: 0.5px solid rgba(255,255,255,0.2);
-    padding: 0.875rem 2rem;
-    border-radius: 100px;
-    font-family: 'DM Sans', sans-serif;
-    font-size: 0.9rem;
-    font-weight: 500;
-    cursor: pointer;
-    text-decoration: none;
-    display: inline-block;
+    padding: 0.875rem 2rem; border-radius: 100px;
+    font-family: 'DM Sans', sans-serif; font-size: 0.9rem; font-weight: 500;
+    cursor: pointer; text-decoration: none; display: inline-block;
     transition: background 0.2s, border-color 0.2s;
   }
   .btn-secondary:hover { background: rgba(255,255,255,0.05); border-color: rgba(255,255,255,0.35); }
   .hero-stats {
     display: flex; gap: 3rem; margin-top: 4rem;
-    padding-top: 2rem;
-    border-top: 0.5px solid var(--border);
+    padding-top: 2rem; border-top: 0.5px solid var(--border);
   }
   .stat-num { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; color: var(--text); }
   .stat-label { font-size: 0.8rem; color: var(--muted); font-weight: 400; }
@@ -146,50 +116,35 @@
   section { padding: 6rem 3rem; }
   .section-label {
     font-size: 0.75rem; font-weight: 600; letter-spacing: 0.15em;
-    color: var(--accent); text-transform: uppercase;
-    margin-bottom: 1rem;
+    color: var(--accent); text-transform: uppercase; margin-bottom: 1rem;
   }
   .section-title {
     font-family: 'Syne', sans-serif;
     font-size: clamp(2rem, 4vw, 3rem);
-    font-weight: 700;
-    letter-spacing: -0.03em;
-    line-height: 1.1;
-    margin-bottom: 3rem;
+    font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 3rem;
   }
 
   /* SKILLS */
   .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
   .skill-card {
-    background: var(--card);
-    border: 0.5px solid var(--border);
-    border-radius: 16px;
-    padding: 1.75rem;
+    background: var(--card); border: 0.5px solid var(--border);
+    border-radius: 16px; padding: 1.75rem;
     transition: border-color 0.2s, transform 0.2s;
   }
   .skill-card:hover { border-color: rgba(123,94,255,0.3); transform: translateY(-3px); }
-  .skill-icon {
-    width: 44px; height: 44px; border-radius: 12px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: 20px; margin-bottom: 1.25rem;
-  }
+  .skill-icon { width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 1.25rem; }
   .skill-name { font-family: 'Syne', sans-serif; font-size: 1.1rem; font-weight: 700; margin-bottom: 0.5rem; }
   .skill-desc { font-size: 0.875rem; color: var(--muted); line-height: 1.6; margin-bottom: 1.25rem; }
   .skill-tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tag {
-    font-size: 0.75rem; font-weight: 500; padding: 4px 10px;
-    border-radius: 100px; border: 0.5px solid var(--border);
-    color: var(--muted);
-  }
+  .tag { font-size: 0.75rem; font-weight: 500; padding: 4px 10px; border-radius: 100px; border: 0.5px solid var(--border); color: var(--muted); }
   .tag.accent { border-color: rgba(123,94,255,0.3); color: #a48fff; background: rgba(123,94,255,0.08); }
   .tag.teal { border-color: rgba(0,212,170,0.3); color: #33e8c0; background: rgba(0,212,170,0.08); }
   .tag.coral { border-color: rgba(255,107,107,0.3); color: #ff9a9a; background: rgba(255,107,107,0.08); }
 
   /* EXPERIENCE */
-  .timeline { position: relative; max-width: 800px; }
+  .timeline { position: relative; max-width: 860px; }
   .timeline::before {
-    content: '';
-    position: absolute; left: 20px; top: 0; bottom: 0; width: 1px;
+    content: ''; position: absolute; left: 20px; top: 0; bottom: 0; width: 1px;
     background: linear-gradient(to bottom, var(--accent), rgba(123,94,255,0.1));
   }
   .timeline-item { display: flex; gap: 2rem; margin-bottom: 3rem; position: relative; }
@@ -201,8 +156,7 @@
   }
   .timeline-content {
     background: var(--card); border: 0.5px solid var(--border);
-    border-radius: 16px; padding: 1.75rem; flex: 1;
-    transition: border-color 0.2s;
+    border-radius: 16px; padding: 1.75rem; flex: 1; transition: border-color 0.2s;
   }
   .timeline-content:hover { border-color: rgba(123,94,255,0.25); }
   .timeline-header { display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 0.5rem; }
@@ -211,9 +165,26 @@
     font-size: 0.75rem; font-weight: 500; padding: 4px 12px; border-radius: 100px;
     background: rgba(123,94,255,0.1); border: 0.5px solid rgba(123,94,255,0.2); color: #a48fff;
   }
-  .timeline-company { color: var(--accent2); font-size: 0.9rem; font-weight: 500; margin-bottom: 0.75rem; }
+  .timeline-company { color: var(--accent2); font-size: 0.9rem; font-weight: 500; margin-bottom: 0.5rem; }
   .timeline-location { font-size: 0.8rem; color: var(--muted); margin-bottom: 1rem; }
-  .timeline-desc { font-size: 0.9rem; color: var(--muted); line-height: 1.8; }
+
+  .metrics-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1rem 0; }
+  .metric-chip {
+    background: rgba(0,212,170,0.08); border: 0.5px solid rgba(0,212,170,0.25);
+    border-radius: 8px; padding: 0.4rem 0.9rem;
+    font-size: 0.78rem; color: #33e8c0; font-weight: 600;
+  }
+  .sub-title {
+    font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent2);
+    margin-top: 1.25rem; margin-bottom: 0.5rem;
+  }
+  .bullet-list { list-style: none; padding: 0; }
+  .bullet-list li {
+    font-size: 0.875rem; color: var(--muted); line-height: 1.7;
+    padding-left: 1.25rem; position: relative; margin-bottom: 0.2rem;
+  }
+  .bullet-list li::before { content: '→'; position: absolute; left: 0; color: var(--accent); font-size: 0.75rem; top: 0.15em; }
 
   /* EDUCATION */
   .edu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
@@ -224,8 +195,7 @@
     position: relative; overflow: hidden;
   }
   .edu-card::before {
-    content: '';
-    position: absolute; top: 0; left: 0; right: 0; height: 3px;
+    content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
     background: linear-gradient(to right, var(--accent), var(--accent2));
     border-radius: 16px 16px 0 0;
   }
@@ -233,8 +203,7 @@
   .edu-degree { font-family: 'Syne', sans-serif; font-size: 1.05rem; font-weight: 700; margin-bottom: 0.5rem; }
   .edu-school { color: var(--muted); font-size: 0.85rem; line-height: 1.6; margin-bottom: 1rem; }
   .edu-period {
-    display: inline-block; font-size: 0.75rem; font-weight: 500;
-    padding: 4px 12px; border-radius: 100px;
+    display: inline-block; font-size: 0.75rem; font-weight: 500; padding: 4px 12px; border-radius: 100px;
     background: rgba(0,212,170,0.08); border: 0.5px solid rgba(0,212,170,0.25); color: #33e8c0;
   }
 
@@ -243,8 +212,7 @@
   .cert-card {
     background: var(--card); border: 0.5px solid var(--border);
     border-radius: 12px; padding: 1.25rem 1.5rem;
-    display: flex; gap: 1rem; align-items: center;
-    transition: border-color 0.2s;
+    display: flex; gap: 1rem; align-items: center; transition: border-color 0.2s;
   }
   .cert-card:hover { border-color: rgba(255,107,107,0.25); }
   .cert-icon {
@@ -258,25 +226,18 @@
   .contact-wrap {
     background: var(--card); border: 0.5px solid var(--border);
     border-radius: 24px; padding: 3rem;
-    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem;
-    max-width: 900px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; max-width: 900px;
   }
   .contact-label { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; margin-bottom: 0.5rem; }
   .contact-value { font-family: 'Syne', sans-serif; font-size: 1rem; font-weight: 600; color: var(--text); word-break: break-all; }
   .contact-value a { color: var(--accent); text-decoration: none; }
   .contact-value a:hover { text-decoration: underline; }
-  .contact-item { margin-bottom: 2rem; }
+  .contact-item { margin-bottom: 1.75rem; }
   .contact-big { font-family: 'Syne', sans-serif; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; line-height: 1.2; margin-bottom: 1rem; }
   .contact-sub { color: var(--muted); font-size: 0.95rem; line-height: 1.7; }
 
-  /* FOOTER */
-  footer {
-    text-align: center; padding: 2rem 3rem;
-    border-top: 0.5px solid var(--border);
-    color: var(--muted); font-size: 0.8rem;
-  }
+  footer { text-align: center; padding: 2rem 3rem; border-top: 0.5px solid var(--border); color: var(--muted); font-size: 0.8rem; }
 
-  /* SCROLLBAR */
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: var(--bg); }
   ::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.1); border-radius: 10px; }
@@ -308,9 +269,9 @@
 <section class="hero" id="about">
   <div class="hero-tag">Available for opportunities</div>
   <h1 class="hero-name">Jagadeesh<br><em>Chittineedi</em></h1>
-  <p class="hero-role">Software Analyst &amp; Data Analyst</p>
+  <p class="hero-role">Data Analyst · Software Analyst · BI Developer</p>
   <p class="hero-desc">
-    A passionate data analyst with a unique blend of analytics and software development experience. Designing interactive dashboards, automating reporting workflows, and delivering zero-error insights that shape strategy.
+    Passionate Data Analyst based in Hyderabad with 1.5+ years of experience in data analytics, AI data operations, and software development. Specialising in Power BI dashboards, optimised SQL reporting, Excel MIS automation, and AI training data validation — delivering zero-error insights that shape strategy.
   </p>
   <div class="hero-btns">
     <a href="#contact" class="btn-primary">Get in touch</a>
@@ -318,15 +279,19 @@
   </div>
   <div class="hero-stats">
     <div>
-      <div class="stat-num">1+</div>
+      <div class="stat-num">1.5+</div>
       <div class="stat-label">Years experience</div>
     </div>
     <div>
-      <div class="stat-num">2+</div>
-      <div class="stat-label">Roles held</div>
+      <div class="stat-num">35%</div>
+      <div class="stat-label">Manual effort reduced</div>
     </div>
     <div>
-      <div class="stat-num">2</div>
+      <div class="stat-num">0</div>
+      <div class="stat-label">Reporting escalations</div>
+    </div>
+    <div>
+      <div class="stat-num">4</div>
       <div class="stat-label">Certifications</div>
     </div>
   </div>
@@ -339,68 +304,56 @@
   <div class="skills-grid">
 
     <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(123,94,255,0.12);">📊</div>
-      <div class="skill-name">Data Analytics</div>
-      <div class="skill-desc">Building interactive dashboards and automated reporting workflows with a focus on zero-error delivery.</div>
+      <div class="skill-icon" style="background:rgba(123,94,255,0.12);">📊</div>
+      <div class="skill-name">Data Analytics &amp; BI</div>
+      <div class="skill-desc">Building KPI dashboards, MIS reports, and variance analysis to drive measurable business impact with zero escalations.</div>
       <div class="skill-tags">
-        <span class="tag accent">Power BI</span>
-        <span class="tag accent">SQL</span>
-        <span class="tag accent">Excel</span>
+        <span class="tag accent">Power BI</span><span class="tag accent">DAX</span><span class="tag accent">SQL</span><span class="tag accent">Excel</span>
       </div>
     </div>
 
     <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(0,212,170,0.12);">🐍</div>
+      <div class="skill-icon" style="background:rgba(0,212,170,0.12);">🤖</div>
+      <div class="skill-name">AI Data Operations</div>
+      <div class="skill-desc">Image classification, label validation, and transcript quality reviews for ML model training pipelines (AIDO &amp; MLOps).</div>
+      <div class="skill-tags">
+        <span class="tag teal">AIDO</span><span class="tag teal">MLOps</span><span class="tag teal">Data Quality</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon" style="background:rgba(255,107,107,0.12);">🐍</div>
       <div class="skill-name">Programming</div>
-      <div class="skill-desc">Scripting, automation, and data processing workflows using Python and SQL for efficient data pipelines.</div>
+      <div class="skill-desc">Scripting, automation, and data pipelines using Python and SQL for efficient reporting and data extraction workflows.</div>
       <div class="skill-tags">
-        <span class="tag teal">Python</span>
-        <span class="tag teal">SQL</span>
-        <span class="tag teal">PHP</span>
+        <span class="tag coral">Python</span><span class="tag coral">SQL</span><span class="tag coral">PHP</span>
       </div>
     </div>
 
     <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(255,107,107,0.12);">📱</div>
+      <div class="skill-icon" style="background:rgba(123,94,255,0.12);">📋</div>
+      <div class="skill-name">Excel &amp; Reporting</div>
+      <div class="skill-desc">Automating MIS reports using advanced Excel — VLOOKUP, XLOOKUP, Pivot Tables, and dynamic dashboards.</div>
+      <div class="skill-tags">
+        <span class="tag accent">VLOOKUP</span><span class="tag accent">XLOOKUP</span><span class="tag accent">Pivot Tables</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon" style="background:rgba(0,212,170,0.12);">🔍</div>
+      <div class="skill-name">Root Cause Analysis</div>
+      <div class="skill-desc">Data cleansing, variance analysis, and root cause investigations to reduce false positives and improve accuracy.</div>
+      <div class="skill-tags">
+        <span class="tag teal">RCA</span><span class="tag teal">Variance Analysis</span><span class="tag teal">Data Cleansing</span>
+      </div>
+    </div>
+
+    <div class="skill-card">
+      <div class="skill-icon" style="background:rgba(255,107,107,0.12);">📱</div>
       <div class="skill-name">Mobile Development</div>
-      <div class="skill-desc">Collaborating with cross-functional teams to build and optimize mobile applications across devices.</div>
+      <div class="skill-desc">Building and optimising mobile apps across devices, managing server environments and code quality reviews.</div>
       <div class="skill-tags">
-        <span class="tag coral">Mobile Apps</span>
-        <span class="tag coral">Performance</span>
-        <span class="tag coral">SSH</span>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(123,94,255,0.12);">🔍</div>
-      <div class="skill-name">Business Intelligence</div>
-      <div class="skill-desc">Improving data integrity and delivering measurable business impact through BI tools and Databricks.</div>
-      <div class="skill-tags">
-        <span class="tag accent">Databricks</span>
-        <span class="tag accent">BI Tools</span>
-        <span class="tag accent">Reporting</span>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(0,212,170,0.12);">⚡</div>
-      <div class="skill-name">Server Management</div>
-      <div class="skill-desc">Managing server environments, optimizing applications for speed, scalability, and technical troubleshooting.</div>
-      <div class="skill-tags">
-        <span class="tag teal">Server Admin</span>
-        <span class="tag teal">Scalability</span>
-        <span class="tag teal">Code Review</span>
-      </div>
-    </div>
-
-    <div class="skill-card">
-      <div class="skill-icon" style="background: rgba(255,107,107,0.12);">🎯</div>
-      <div class="skill-name">Software Analysis</div>
-      <div class="skill-desc">Analyzing software systems, improving workflows, and ensuring quality through structured testing and reviews.</div>
-      <div class="skill-tags">
-        <span class="tag coral">Analysis</span>
-        <span class="tag coral">QA</span>
-        <span class="tag coral">Workflows</span>
+        <span class="tag coral">Mobile Apps</span><span class="tag coral">SSH</span><span class="tag coral">Code Review</span>
       </div>
     </div>
 
@@ -417,14 +370,37 @@
       <div class="timeline-dot">💼</div>
       <div class="timeline-content">
         <div class="timeline-header">
-          <div class="timeline-title">Software Analyst</div>
+          <div class="timeline-title">Software Analyst (Data Analyst)</div>
           <div class="timeline-period">Dec 2024 – Present</div>
         </div>
         <div class="timeline-company">Teleperformance</div>
-        <div class="timeline-location">📍 Hyderabad, Telangana, India</div>
-        <div class="timeline-desc">
-          Working as a Software Analyst at one of the world's leading digital services companies, applying analytical skills and technical expertise to solve business challenges and drive operational efficiency.
+        <div class="timeline-location">📍 Hyderabad, India</div>
+        <div class="metrics-row">
+          <span class="metric-chip">↓ 35% manual effort</span>
+          <span class="metric-chip">↓ 10% false positives</span>
+          <span class="metric-chip">✓ 0 escalations</span>
         </div>
+        <div class="sub-title">🤖 AIDO — AI Data Operations</div>
+        <ul class="bullet-list">
+          <li>Identified and classified images based on prompts for AI/ML bot training</li>
+          <li>Validated image labels to ensure data quality for model training pipelines</li>
+          <li>Delivered clean, correctly labelled datasets improving bot performance</li>
+        </ul>
+        <div class="sub-title">⚙️ MLOps — Machine Learning Operations</div>
+        <ul class="bullet-list">
+          <li>Reviewed and validated bot &amp; user transcripts for data quality compliance</li>
+          <li>Categorised data labels based on business criteria &amp; annotation guidelines</li>
+          <li>Managed validation records in Google Sheets for quality review &amp; reporting</li>
+          <li>Worked on Google Ads platform for campaign data requirements</li>
+        </ul>
+        <div class="sub-title">📊 Data Analytics</div>
+        <ul class="bullet-list">
+          <li>Designed and maintained Power BI dashboards tracking KPIs — productivity, SLA adherence, accuracy rate, and turnaround time</li>
+          <li>Automated MIS reports using SQL &amp; Excel, reducing manual effort by 35%</li>
+          <li>Performed data cleansing, variance analysis &amp; root cause analysis</li>
+          <li>Reduced false positives by 10% through advanced data pattern analysis</li>
+          <li>Maintained zero customer escalations on reporting accuracy</li>
+        </ul>
       </div>
     </div>
 
@@ -437,9 +413,13 @@
         </div>
         <div class="timeline-company">Receptum E-Logic Software Solutions Pvt. Ltd.</div>
         <div class="timeline-location">📍 Rajahmundry, Andhra Pradesh, India</div>
-        <div class="timeline-desc">
-          Collaborated with cross-functional teams to build mobile applications ensuring optimal performance across devices. Handled technical troubleshooting, participated in code reviews, optimized applications for speed and scalability, and managed server environments using SSH connections.
-        </div>
+        <ul class="bullet-list" style="margin-top:0.75rem;">
+          <li>Collaborated with cross-functional teams to build mobile applications</li>
+          <li>Ensured optimal performance across devices and handled technical troubleshooting</li>
+          <li>Participated in code reviews to maintain high coding standards</li>
+          <li>Optimised applications for speed and scalability</li>
+          <li>Managed server environments using SSH connections</li>
+        </ul>
       </div>
     </div>
 
@@ -451,19 +431,16 @@
   <div class="section-label">Academic background</div>
   <h2 class="section-title">Education</h2>
   <div class="edu-grid">
-
     <div class="edu-card">
       <div class="edu-degree">B.Tech — Electrical &amp; Electronics Engineering</div>
       <div class="edu-school">Bonam Venkata Chalamaiah Engineering College, Odalarevu, Allavaram Mandal, PIN-533210</div>
       <div class="edu-period">Aug 2019 – Jun 2022</div>
     </div>
-
     <div class="edu-card">
       <div class="edu-degree">Diploma — Electrical &amp; Electronics Engineering</div>
       <div class="edu-school">Bonam Venkata Chalamaiah Institute of Technology and Science, Batlapalem, Amalpuram, PIN-533201</div>
       <div class="edu-period">Aug 2016 – Jun 2019</div>
     </div>
-
   </div>
 
   <div style="margin-top: 3rem;">
@@ -475,7 +452,15 @@
       </div>
       <div class="cert-card">
         <div class="cert-icon">🏅</div>
-        <div class="cert-name">Get Started with SQL Analytics and BI on Databricks</div>
+        <div class="cert-name">SQL Analytics &amp; BI on Databricks</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">🐍</div>
+        <div class="cert-name">Python &amp; SQL — HackerRank</div>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon">📊</div>
+        <div class="cert-name">Excel &amp; Business Intelligence — Simplilearn</div>
       </div>
     </div>
   </div>
@@ -496,16 +481,20 @@
         <div class="contact-value"><a href="mailto:chittineedi071@gmail.com">chittineedi071@gmail.com</a></div>
       </div>
       <div class="contact-item">
-        <div class="contact-label">Location</div>
-        <div class="contact-value">Hyderabad, Telangana, India</div>
+        <div class="contact-label">Phone</div>
+        <div class="contact-value"><a href="tel:+919666586792">+91 9666586792</a></div>
       </div>
       <div class="contact-item">
         <div class="contact-label">LinkedIn</div>
         <div class="contact-value"><a href="https://www.linkedin.com/in/jagadeeshchittineedi-170406236" target="_blank">linkedin.com/in/jagadeeshchittineedi</a></div>
       </div>
       <div class="contact-item">
-        <div class="contact-label">Current role</div>
-        <div class="contact-value">Software Analyst @ Teleperformance</div>
+        <div class="contact-label">Portfolio</div>
+        <div class="contact-value"><a href="https://portfolio1-ten-ivory.vercel.app/" target="_blank">portfolio1-ten-ivory.vercel.app</a></div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-label">Location</div>
+        <div class="contact-value">Hyderabad, Telangana, India</div>
       </div>
     </div>
   </div>
